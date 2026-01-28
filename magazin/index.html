@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>UNIQLO • Главная</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<script src="app.js"></script>
+<body data-page="home">
+
+  <header class="header header--hero">
+    <div class="container header__row">
+      <a class="brand" href="index.html" aria-label="Главная">
+        <div class="brand__logos">
+          <div class="logo-box"><span>UQ</span></div>
+          <div class="logo-box"><span>UNIQ</span></div>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Разделы">
+        <a href="index.html" data-nav="home">Женщины</a>
+        <a href="catalog.html" data-nav="catalog" data-mega-trigger>Мужчины</a>
+        <a href="catalog.html">Дети</a>
+        <a href="catalog.html">Малыши</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="icon-btn" href="cart.html" aria-label="Корзина">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M6 7h15l-2 10H8L6 7Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6 7 5 4H2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M9 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" stroke="currentColor" stroke-width="1.8"/></svg>
+          <span class="badge" data-cart-badge>0</span>
+        </a>
+        <a class="icon-btn" href="login.html" aria-label="Избранное">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.6-9.3-8.5C.9 9.1 2.7 6 6.2 6c1.8 0 3.1 1 3.8 2 0 0 1.3-2 3.8-2 3.5 0 5.3 3.1 3.5 6.5C19 16.4 12 21 12 21Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Mega menu (как на скрине) -->
+    <div class="mega" id="megaMenu" aria-label="Категории">
+      <div class="mega__grid">
+        <div class="mega__item"><div class="mega__icon">👕</div><div class="mega__label">Футболки</div></div>
+        <div class="mega__item"><div class="mega__icon">🧥</div><div class="mega__label">Свитера</div></div>
+        <div class="mega__item"><div class="mega__icon">👗</div><div class="mega__label">Платья</div></div>
+        <div class="mega__item"><div class="mega__icon">👖</div><div class="mega__label">Брюки</div></div>
+        <div class="mega__item"><div class="mega__icon">👜</div><div class="mega__label">Аксессуары</div></div>
+        <div class="mega__item"><div class="mega__icon">👔</div><div class="mega__label">Рубашки</div></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="hero__slide is-active">
+      <img src="https://images.unsplash.com/photo-1520975866681-78fd8a2c9f7b?auto=format&fit=crop&w=2200&q=80" alt="Баннер 1">
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <div class="pill">ПРИЛОЖЕНИЕ</div>
+        <h1 class="hero__title">Хлопковая футболка</h1>
+        <p class="hero__subtitle">Мягкая, быстросохнущая и не мнущаяся</p>
+        <div class="hero__price">от 2190 р</div>
+      </div>
+    </div>
+
+    <div class="hero__slide">
+      <img src="https://images.unsplash.com/photo-1520975708794-3f6cc3c8932b?auto=format&fit=crop&w=2200&q=80" alt="Баннер 2">
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <div class="pill">ПРИЛОЖЕНИЕ</div>
+        <h1 class="hero__title">Новая коллекция топов</h1>
+        <p class="hero__subtitle">Поддержка в течении всего дня и легкий стиль</p>
+        <div class="hero__price">от 1990 р</div>
+      </div>
+    </div>
+
+    <div class="hero__nav" aria-hidden="false">
+      <button class="hero__arrow left" data-hero-left aria-label="Назад">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M14.5 5 8.5 12l6 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="hero__arrow right" data-hero-right aria-label="Вперёд">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M9.5 5 15.5 12l-6 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+
+    <div class="hero__dots" aria-label="Переключение слайдов"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__row">
+      <div>© Практика • макет UNIQLO-стайл</div>
+      <div style="display:flex; gap:16px;">
+        <a href="delivery.html">Доставка</a>
+        <a href="about.html">О нас</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

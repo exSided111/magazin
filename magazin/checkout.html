@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>UNIQLO • Оформление заказа</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="checkout">
+
+<header class="header">
+  <div class="container header__row">
+    <a class="brand" href="index.html" aria-label="Главная">
+      <div class="brand__logos">
+        <div class="logo-box"><span>UQ</span></div>
+        <div class="logo-box"><span>UNIQ</span></div>
+      </div>
+    </a>
+
+    <nav class="nav" aria-label="Разделы">
+      <a href="index.html" data-nav="home">Женщины</a>
+      <a href="catalog.html" data-nav="catalog">Мужчины</a>
+      <a href="catalog.html">Дети</a>
+      <a href="catalog.html">Малыши</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="icon-btn" href="cart.html" aria-label="Корзина">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M6 7h15l-2 10H8L6 7Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6 7 5 4H2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M9 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" stroke="currentColor" stroke-width="1.8"/></svg>
+        <span class="badge" data-cart-badge>0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+  <div class="container">
+    <h1 class="section__title">Оформление заказа</h1>
+    <p class="section__sub">Заполните данные. Заказ сохранится в MySQL.</p>
+
+    <div class="panel" style="max-width:760px;">
+      <form id="checkoutForm">
+        <div class="field">
+          <label for="email">Почта</label>
+          <input id="email" name="email" type="email" placeholder="you@mail.ru" required />
+        </div>
+
+        <div class="field">
+          <label for="phone">Телефон</label>
+          <input id="phone" name="phone" type="tel" placeholder="+7 (999) 123-45-67" required />
+        </div>
+
+        <div class="field">
+          <label for="name">Имя</label>
+          <input id="name" name="name" type="text" placeholder="Ваше имя" required />
+        </div>
+
+        <div class="field">
+          <label for="address">Адрес доставки</label>
+          <input id="address" name="address" type="text" placeholder="Город, улица, дом, кв." required />
+        </div>
+
+        <div class="field">
+          <label for="comment">Комментарий</label>
+          <input id="comment" name="comment" type="text" placeholder="Например: позвонить за 10 минут" />
+        </div>
+
+        <button class="btn" type="submit">Подтвердить заказ</button>
+        <div class="note" id="checkoutMsg"></div>
+
+        <a class="link-muted" href="cart.html">← Назад в корзину</a>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer__row">
+    <div>© Практика</div>
+    <div style="display:flex; gap:16px;">
+      <a href="delivery.html">Доставка</a>
+      <a href="about.html">О нас</a>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
